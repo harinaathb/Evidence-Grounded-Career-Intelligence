@@ -1,7 +1,5 @@
 # Evidence-Grounded Career Intelligence
 
-**Career advice that is backed by proof, not guesses.**
-
 [Live Demo](https://evidence-grounded-career-intelligen.vercel.app)
 
 ![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=node.js&logoColor=white)
